@@ -1,3 +1,18 @@
+# Lancer l?exp?rience immersive
+
+```sh
+npm ci
+npm run dev
+```
+
+Validation : `npm test`, `npm run test:e2e`, `npm run build`. Pr?visualisation : `npm run preview`.
+
+Le projet est pr?par? pour Vercel avec `vercel.json` et une fonction de contact. Pour activer les e-mails, renseigner `RESEND_API_KEY`, `CONTACT_TO` et `CONTACT_FROM` c?t? serveur. Sans ces param?tres, le formulaire indique l?indisponibilit? et permet de t?l?charger le message.
+
+[Documentation technique et d?ploiement](docs/DEVELOPMENT.md) ? [Analyse de l?architecture initiale](docs/ARCHITECTURE.md) ? [Dossier acad?mique initial int?gral](public/etude-nchaf.md)
+
+---
+
 # NCHAF — Une technologie. Trois façons de sécher.
 
 **Projet entrepreneurial de séchage intelligent, pensé pour les usages des ménages marocains.**
